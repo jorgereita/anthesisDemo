@@ -1,6 +1,6 @@
 # Greenhouse Gas Emissions Dashboard
 
-A modern Angular web application for visualizing and analyzing annual greenhouse gas emissions data. Built with Angular 17, Angular Material, and Chart.js.
+A  Angular web application for visualizing and analyzing annual greenhouse gas emissions data. Built with Angular 17, Angular Material, and Chart.js.
 
 ## Features
 
@@ -20,25 +20,6 @@ A modern Angular web application for visualizing and analyzing annual greenhouse
 - **Testing**: Jasmine & Karma
 - **Styling**: SCSS
 
-## Project Structure
-
-```
-src/
-├── app/
-│   ├── components/
-│   │   ├── emissions-chart/          # Chart visualization component
-│   │   └── emissions-dashboard/      # Main dashboard component
-│   ├── models/
-│   │   └── emission.interface.ts     # TypeScript interfaces
-│   ├── services/
-│   │   └── emission-data.service.ts  # Data service with filtering logic
-│   ├── app.component.ts              # Root component
-│   └── app.component.html
-├── assets/
-│   └── emissions-data.json           # Sample emission data
-├── main.ts                           # Application bootstrap
-└── styles.scss                       # Global styles
-```
 
 ## Architecture
 
@@ -87,11 +68,6 @@ npm start
 
 3. Open your browser and navigate to `http://localhost:4200`
 
-### Building for Production
-
-```bash
-npm run build
-```
 
 The build artifacts will be stored in the `dist/` directory.
 
@@ -99,22 +75,6 @@ The build artifacts will be stored in the `dist/` directory.
 
 ```bash
 npm test
-```
-
-## Data Format
-
-The application expects JSON data in the following format:
-
-```json
-[
-  {
-    "year": 2015,
-    "emissions": 5.2,
-    "emission_type": "CO2",
-    "country": "United Kingdom",
-    "activity": "Air travel"
-  }
-]
 ```
 
 ## Usage
@@ -140,14 +100,6 @@ Run tests with:
 npm test
 ```
 
-## Code Quality
-
-- **TypeScript**: Strict type checking enabled
-- **Interfaces**: All data structures are typed with TypeScript interfaces
-- **Documentation**: JSDoc comments for all public methods
-- **Modular Design**: Standalone components for better tree-shaking
-- **Clean Code**: Separation of concerns, single responsibility principle
-
 ## Browser Support
 
 - Chrome (latest)
@@ -159,12 +111,6 @@ npm test
 
 This project is created for demonstration purposes.
 
-## Author
 
-Built as a technical assessment demonstrating:
-- Advanced Angular and TypeScript knowledge
-- Clean architecture and separation of concerns
-- Data visualization capabilities
-- Testing practices
-- Modern UI/UX design
+
 
