@@ -1,0 +1,33 @@
+<div class="app-container">
+  <mat-toolbar class="app-header">
+    <div class="header-content">
+      <div class="header-title">
+        <mat-icon>eco</mat-icon>
+        <h1>{{ title }}</h1>
+      </div>
+      <nav class="nav-menu">
+        <a 
+          mat-button 
+          routerLink="/dashboard" 
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{exact: false}">
+          <mat-icon>dashboard</mat-icon>
+          <span>Dashboard</span>
+        </a>
+        <a 
+          mat-button 
+          routerLink="/about" 
+          routerLinkActive="active">
+          <mat-icon>person</mat-icon>
+          <span>About</span>
+        </a>
+      </nav>
+    </div>
+  </mat-toolbar>
+  <main class="app-main">
+    <div [@routeAnimation]="router.url">
+      <router-outlet></router-outlet>
+    </div>
+  </main>
+</div>
+

@@ -1,0 +1,102 @@
+<div class="about-container" [@staggerFadeIn]>
+  <!-- Profile Card -->
+  <mat-card class="profile-card" [@fadeInUp]>
+    <mat-card-header>
+      <div class="profile-header">
+        <div class="profile-avatar">
+          <mat-icon class="avatar-icon">person</mat-icon>
+        </div>
+        <div class="profile-info">
+          <mat-card-title>{{ profile.name }}</mat-card-title>
+          <mat-card-subtitle>{{ profile.title }}</mat-card-subtitle>
+        </div>
+      </div>
+    </mat-card-header>
+
+    <mat-card-content>
+      <div class="profile-details" [@staggerFadeIn]>
+        <div class="detail-item" [@fadeInUp]>
+          <mat-icon>email</mat-icon>
+          <div class="detail-content">
+            <span class="detail-label">Email</span>
+            <a (click)="sendEmail()" class="detail-value clickable">{{ profile.email }}</a>
+          </div>
+        </div>
+
+        <mat-divider></mat-divider>
+
+        <div class="detail-item" [@fadeInUp]>
+          <mat-icon>badge</mat-icon>
+          <div class="detail-content">
+            <span class="detail-label">ID</span>
+            <span class="detail-value">{{ profile.id }}</span>
+          </div>
+        </div>
+
+        <mat-divider></mat-divider>
+
+        <div class="detail-item" [@fadeInUp]>
+          <mat-icon>phone</mat-icon>
+          <div class="detail-content">
+            <span class="detail-label">Phone</span>
+            <a [href]="'tel:' + profile.phone" class="detail-value clickable">{{ profile.phone }}</a>
+          </div>
+        </div>
+
+        <mat-divider></mat-divider>
+
+        <div class="detail-item" [@fadeInUp]>
+          <mat-icon>link</mat-icon>
+          <div class="detail-content">
+            <span class="detail-label">LinkedIn</span>
+            <a (click)="openLinkedIn()" class="detail-value clickable">{{ profile.linkedin }}</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-section" [@fadeInUp]>
+        <h3>Skills & Technologies</h3>
+        <div class="skills-chips">
+          <mat-chip>Angular</mat-chip>
+          <mat-chip>TypeScript</mat-chip>
+          <mat-chip>JavaScript</mat-chip>
+          <mat-chip>HTML/CSS</mat-chip>
+          <mat-chip>Chart.js</mat-chip>
+          <mat-chip>Angular Material</mat-chip>
+          <mat-chip>RxJS</mat-chip>
+          <mat-chip>Testing</mat-chip>
+        </div>
+      </div>
+    </mat-card-content>
+
+    <mat-card-actions>
+      <button 
+        mat-raised-button 
+        color="primary" 
+        (click)="downloadReport()"
+        [disabled]="loading || yearlyData.length === 0"
+        [@fadeInUp]>
+        <mat-icon>download</mat-icon>
+        <span>Download Emissions Report</span>
+      </button>
+      <div *ngIf="loading" class="loading-indicator">
+        <mat-icon class="spinning">refresh</mat-icon>
+        <span>Loading chart data...</span>
+      </div>
+    </mat-card-actions>
+  </mat-card>
+
+  <!-- About Project Card -->
+  <mat-card class="project-card" [@fadeInUp]>
+    <mat-card-header>
+      <mat-card-title>About This Project</mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+      <p>
+        This Demo project is a demonstration for Anthesis, has no real data or functionality, it is just a demo to show some skills and technologies.
+      </p>
+    
+    </mat-card-content>
+  </mat-card>
+</div>
+
